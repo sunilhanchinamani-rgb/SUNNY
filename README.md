@@ -1,0 +1,12 @@
+haveri
+bangalore
+mysore
+haveri
+bangalore
+mysore
+hassan
+mangalore
+haveri
+bidar
+gulbarga
+davangeri
